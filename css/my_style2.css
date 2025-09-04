@@ -1,0 +1,128 @@
+:root {
+    --bright-pink-crayola: #ee4b6aff;
+    --pink: #f4b8c3ff;
+    --black: #010001ff;
+    --flax: #f2e47dff;
+    --arylide-yellow: #e6d460ff;
+    --mimi-pink: #fed7deff;
+    --red-cmyk: #ea261fff;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    color: var(--black);
+}
+
+
+h1 {
+    color: var(--black);
+    background-color: var(--pink);
+    padding: 5px;
+}
+
+h1 .specie {
+    font-weight: normal;
+}
+
+h2 {
+    color: var(--black);
+    background-color: var(--pink);
+    padding: 5px;
+    margin-top: 20px;
+}
+
+
+em {
+    display: inline-block;
+    background-color: var(--bright-pink-crayola);
+    padding: 2px 6px;
+    font-style: normal;
+    font-weight: bold;
+    border-radius: 3px;
+    color: white;
+}
+
+.evolution {
+    background-color: var(--flax);
+    border: 1px solid var(--arylide-yellow);
+    padding: 2px 4px;
+    border-radius: 3px;
+}
+
+
+#pika1, #pika2 {
+    border: 2px solid var(--red-cmyk);
+    padding: 5px;
+    background-color: white;
+    border-radius: 5px;
+}
+
+#pika1 {
+    float: right;
+    margin-left: 15px;
+}
+
+#pika2 {
+    float: right;
+    margin-left: 10px;
+    margin-top: -30px;
+}
+
+
+ul.evolution {
+    background-color: var(--flax);
+    padding: 10px;
+    border-radius: 5px;
+    list-style-type: disc;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    background-color: #fff;
+}
+
+th, td {
+    border: 1px solid var(--black);
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: var(--pink);
+    color: var(--black);
+}
+
+
+#footer {
+    margin-top: 20px;
+    text-align: left;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    margin: 20px auto;   
+    color: var(--black);
+    width: 900px;       
+}
+table {
+    width: 70%;            
+    border-collapse: collapse;
+    margin-top: 10px;
+    background-color: #fff;
+    float: left;            
+}
+
+#pika2 {
+    float: right;           
+    margin-left: 15px;
+    margin-top: 0;
+    border: 2px solid var(--red-cmyk);
+    padding: 5px;
+    background-color: white;
+    border-radius: 5px;
+}
